@@ -1,6 +1,6 @@
 FROM ghcr.io/astral-sh/uv:0.13.9 AS uv
 
-FROM ghcr.io/actions/actions-runner:2.338.2
+FROM ghcr.io/actions/actions-runner:2.339.1
 
 ARG GH_VERSION=2.105.0
 ARG NODE_VERSION=26.13.1
